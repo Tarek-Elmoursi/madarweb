@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "quote": "Madar IT delivered our hospital management platform with exceptional quality. Their team understood our complex requirements and implemented them flawlessly.",
+    "avatar": "/images/ns-avatar-1.png",
+    "name": "Dr. Ahmed Hassan",
+    "position": "Hospital Director",
+    "rating": "4.9"
+  },
+  {
+    "id": 2,
+    "quote": "The school management system they built for us has transformed how we manage our institution. Everything from student records to attendance is now seamless.",
+    "avatar": "/images/ns-avatar-2.png",
+    "name": "Sara El-Masry",
+    "position": "School Administrator",
+    "rating": "5.0"
+  },
+  {
+    "id": 3,
+    "quote": "Their ERP system completely streamlined our HR, finance, and sales operations. The team provided outstanding support throughout the entire implementation process.",
+    "avatar": "/images/ns-avatar-3.png",
+    "name": "Mohamed Karim",
+    "position": "Operations Manager",
+    "rating": "4.8"
+  },
+  {
+    "id": 4,
+    "quote": "Madar IT's AI solutions helped us automate critical business processes. Their expertise in machine learning and natural language processing is truly impressive.",
+    "avatar": "/images/ns-avatar-4.png",
+    "name": "Layla Nour",
+    "position": "CTO, Tech Startup",
+    "rating": "4.9"
+  },
+  {
+    "id": 5,
+    "quote": "The e-commerce platform Madar IT built for us handles thousands of transactions daily with zero downtime. Their payment gateway integration was seamless.",
+    "avatar": "/images/ns-avatar-5.png",
+    "name": "Khaled Rashid",
+    "position": "E-Commerce Director",
+    "rating": "4.7"
+  },
+  {
+    "id": 6,
+    "quote": "Their digital signature solution saved us countless hours of paperwork. The integration with our existing document management system was smooth and efficient.",
+    "avatar": "/images/ns-avatar-6.png",
+    "name": "Nadia Farouk",
+    "position": "Legal Director",
+    "rating": "4.8"
+  }
+]
